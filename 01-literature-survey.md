@@ -28,15 +28,15 @@ The literature survey covered the following major research areas:
 
 ## 3. Traffic Accident Risk Prediction
 
-Recent research has increasingly applied machine learning and deep learning techniques to traffic accident risk prediction. Existing approaches investigate relationships between traffic conditions and accident occurrence using historical and traffic-related data.
+Recent research has increasingly applied machine learning and deep learning techniques to traffic accident risk prediction. Existing approaches investigate relationships between traffic conditions and accident occurrence using historical and traffic-related data [1].
 
-The reviewed approaches include graph-based models, recurrent neural networks, convolutional architectures, attention mechanisms, and explainable deep learning techniques.
+The reviewed approaches include graph-based models, recurrent neural networks, convolutional architectures, attention mechanisms, and explainable deep learning techniques [2].
 
 ### Key Findings
 
-- Deep learning can model complex relationships between traffic conditions and accident risk.
-- Explainable approaches can help identify important factors contributing to predicted risk.
-- Multi-task approaches can combine different crash-related prediction objectives.
+- Deep learning can model complex relationships between traffic conditions and accident risk [1].
+- Explainable approaches can help identify important factors contributing to predicted risk [2].
+- Multi-task approaches can combine different crash-related prediction objectives [3].
 
 ### Limitation Identified
 
@@ -50,15 +50,15 @@ This motivated the investigation of a framework in which traffic-risk informatio
 
 ## 4. Adaptive Traffic Signal Optimization
 
-Adaptive traffic signal control has been extensively studied as a means of improving traffic efficiency in dynamically changing urban environments.
+Adaptive traffic signal control has been extensively studied as a means of improving traffic efficiency in dynamically changing urban environments [4], [22].
 
-Reinforcement Learning (RL), Deep Reinforcement Learning (DRL), and Multi-Agent Reinforcement Learning (MARL) approaches have been explored for dynamically selecting signal timings based on traffic conditions.
+Reinforcement Learning (RL), Deep Reinforcement Learning (DRL), and Multi-Agent Reinforcement Learning (MARL) approaches have been explored for dynamically selecting signal timings based on traffic conditions [4], [22].
 
 ### Key Findings
 
-- Adaptive control can respond to changing traffic demand.
-- Reinforcement learning can optimize signal decisions without relying exclusively on fixed timing plans.
-- Multi-agent approaches can coordinate traffic signals across multiple intersections.
+- Adaptive control can respond to changing traffic demand [4].
+- Reinforcement learning can optimize signal decisions without relying exclusively on fixed timing plans [4].
+- Multi-agent approaches can coordinate traffic signals across multiple intersections [22].
 
 ### Limitations Identified
 
@@ -72,15 +72,15 @@ The literature indicated the importance of incorporating traffic-risk and safety
 
 ## 5. Traffic Conflict Detection
 
-Traffic conflict detection focuses on identifying potentially dangerous interactions between vehicles before they result in actual crashes.
+Traffic conflict detection focuses on identifying potentially dangerous interactions between vehicles before they result in actual crashes [5], [6].
 
-The reviewed research investigated probabilistic approaches and trajectory-based methods for identifying unsafe traffic interactions.
+The reviewed research investigated probabilistic approaches and trajectory-based methods for identifying unsafe traffic interactions [5], [6].
 
 ### Key Findings
 
-- Traffic conflicts can provide information about potentially hazardous situations before crashes occur.
-- Vehicle trajectories can be used to identify unsafe interactions.
-- Conflict-based indicators can complement conventional accident data.
+- Traffic conflicts can provide information about potentially hazardous situations before crashes occur [5].
+- Vehicle trajectories can be used to identify unsafe interactions [6].
+- Conflict-based indicators can complement conventional accident data [5].
 
 ### Limitation Identified
 
@@ -94,15 +94,15 @@ Traffic conflict information provides an additional safety indicator that can co
 
 ## 6. Congestion Prediction and Analysis
 
-Machine learning and deep learning techniques have also been applied to traffic congestion prediction and accident-prone location analysis.
+Machine learning and deep learning techniques have also been applied to traffic congestion prediction and accident-prone location analysis [7], [8].
 
-Existing studies have used traffic, spatial, and network-related information to identify congestion patterns and high-risk locations.
+Existing studies have used traffic, spatial, and network-related information to identify congestion patterns and high-risk locations [7].
 
 ### Key Findings
 
-- Machine learning can identify relationships between traffic conditions and congestion.
-- Spatial network analysis can support identification of accident and congestion-prone areas.
-- Predictive approaches can support more proactive traffic management.
+- Machine learning can identify relationships between traffic conditions and congestion [7].
+- Spatial network analysis can support identification of accident and congestion-prone areas [7].
+- Predictive approaches can support more proactive traffic management [8].
 
 ### Limitations Identified
 
@@ -116,15 +116,15 @@ Congestion prediction can provide an important input for proactive signal manage
 
 ## 7. Multi-Agent Traffic Signal Control
 
-Multi-Agent Reinforcement Learning (MARL) approaches model individual intersections as interacting agents that can coordinate their decisions.
+Multi-Agent Reinforcement Learning (MARL) approaches model individual intersections as interacting agents that can coordinate their decisions [9].
 
-The reviewed studies investigated decentralized and coordinated approaches for traffic signal optimization.
+The reviewed studies investigated decentralized and coordinated approaches for traffic signal optimization [13].
 
 ### Key Findings
 
-- Multiple intersections can cooperate to improve network-level traffic management.
-- Decentralized approaches can improve scalability compared with a single centralized controller.
-- Spatio-temporal traffic information can support coordinated signal decisions.
+- Multiple intersections can cooperate to improve network-level traffic management [9], [12].
+- Decentralized approaches can improve scalability compared with a single centralized controller [12], [13].
+- Spatio-temporal traffic information can support coordinated signal decisions [10].
 
 ### Limitations Identified
 
@@ -140,12 +140,12 @@ These approaches provide a foundation for extending adaptive traffic control bey
 
 Safety-aware ITS research focuses on incorporating traffic safety considerations into intelligent transportation management.
 
-The reviewed studies investigated accident prediction, traffic-risk assessment, traffic conflicts, speed-related violations, and crash severity analysis.
+The reviewed studies investigated accident prediction, traffic-risk assessment, traffic conflicts, speed-related violations, and crash severity analysis [20], [14].
 
 ### Key Findings
 
-- Safety information can complement conventional traffic-efficiency measures.
-- Predictive safety analysis can support proactive traffic management.
+- Safety information can complement conventional traffic-efficiency measures [14].
+- Predictive safety analysis can support proactive traffic management [20], [14].
 - Combining safety and efficiency objectives can improve the decision-making capability of intelligent transportation systems.
 
 ### Limitation Identified
@@ -160,15 +160,15 @@ This research area directly supports the concept of risk-adaptive traffic signal
 
 ## 9. Traffic Forecasting
 
-Traffic forecasting approaches aim to predict future traffic conditions using historical and real-time traffic information.
+Traffic forecasting approaches aim to predict future traffic conditions using historical and real-time traffic information [15], [16], [25].
 
-Spatial-temporal deep learning approaches, including graph-based neural networks, have been investigated for modelling traffic conditions across interconnected road networks.
+Spatial-temporal deep learning approaches, including graph-based neural networks, have been investigated for modelling traffic conditions across interconnected road networks [15], [16].
 
 ### Key Findings
 
-- Traffic forecasting can capture temporal changes in traffic conditions.
-- Spatial relationships between connected locations can improve traffic prediction.
-- Forecasting enables transportation systems to move from reactive responses toward proactive management.
+- Traffic forecasting can capture temporal changes in traffic conditions [15].
+- Spatial relationships between connected locations can improve traffic prediction [16].
+- Forecasting enables transportation systems to move from reactive responses toward proactive management [25].
 
 ### Limitation Identified
 
@@ -182,15 +182,15 @@ Short-term forecasting can provide predictive information to support risk assess
 
 ## 10. Emergency Vehicle Prioritization
 
-Emergency vehicle prioritization approaches aim to reduce response time by dynamically modifying traffic signal operations when emergency vehicles approach an intersection.
+Emergency vehicle prioritization approaches aim to reduce response time by dynamically modifying traffic signal operations when emergency vehicles approach an intersection [19].
 
-Reinforcement learning and decentralized control approaches have been explored for emergency vehicle signal priority.
+Reinforcement learning and decentralized control approaches have been explored for emergency vehicle signal priority [19].
 
 ### Key Findings
 
-- Adaptive signal priority can support faster emergency vehicle movement.
-- Intelligent control can reduce unnecessary delays during emergency response.
-- Decentralized approaches can support coordination across multiple intersections.
+- Adaptive signal priority can support faster emergency vehicle movement [19].
+- Intelligent control can reduce unnecessary delays during emergency response [19].
+- Decentralized approaches can support coordination across multiple intersections [19].
 
 ### Limitation Identified
 
@@ -204,15 +204,15 @@ Emergency response can be incorporated as one of the objectives considered durin
 
 ## 11. Intelligent Decision Support
 
-Intelligent decision-support systems aim to transform traffic observations and predictive information into actionable recommendations for traffic operators.
+Intelligent decision-support systems aim to transform traffic observations and predictive information into actionable recommendations for traffic operators [21].
 
-The reviewed approaches combine traffic monitoring, prediction, and analytical techniques to support data-driven transportation decisions.
+The reviewed approaches combine traffic monitoring, prediction, and analytical techniques to support data-driven transportation decisions [21].
 
 ### Key Findings
 
-- Decision-support systems can assist traffic operators in interpreting complex traffic conditions.
-- Predictive information can improve proactive decision-making.
-- AI-based recommendations can reduce reliance on purely reactive traffic management.
+- Decision-support systems can assist traffic operators in interpreting complex traffic conditions [21].
+- Predictive information can improve proactive decision-making [21].
+- AI-based recommendations can reduce reliance on purely reactive traffic management [21].
 
 ### Limitation Identified
 
@@ -244,13 +244,13 @@ The reviewed literature demonstrates that different AI and machine learning appr
 
 ## 13. Key Findings from the Literature
 
-The literature survey demonstrated that AI, Machine Learning, Deep Learning, Reinforcement Learning, and Multi-Agent Reinforcement Learning can provide significant improvements in traffic prediction, traffic safety analysis, and adaptive signal control.
+The literature survey demonstrated that AI, Machine Learning, Deep Learning, Reinforcement Learning, and Multi-Agent Reinforcement Learning can provide significant improvements in traffic prediction, traffic safety analysis, and adaptive signal control [4], [9], [15], [20].
 
-However, the reviewed studies generally concentrate on individual traffic-management objectives.
+However, the reviewed studies generally concentrate on individual traffic-management objectives [1], [4], [7], [9], [19], [21].
 
-Traffic accident prediction, congestion forecasting, traffic conflict detection, emergency vehicle prioritization, and adaptive signal control are often investigated as separate components.
+Traffic accident prediction, congestion forecasting, traffic conflict detection, emergency vehicle prioritization, and adaptive signal control are often investigated as separate components [1], [5], [7], [9], [19].
 
-This indicates an opportunity to investigate a more integrated approach in which predictive traffic information and safety-related indicators contribute directly to traffic-control decisions.
+This indicates an opportunity to investigate a more integrated approach in which predictive traffic information and safety-related indicators contribute directly to traffic-control decisions [4], [20], [21].
 
 ---
 
@@ -278,6 +278,8 @@ Adaptive Traffic Signal Control
 Unified Risk-Adaptive Traffic Management
 ```
 
+Existing research provides strong solutions for individual components such as traffic prediction, risk assessment, adaptive signal control, and emergency vehicle prioritization [1], [4], [19], [20]. However, their integration into a unified decision-support and control framework remains a significant challenge.
+
 This research gap provided the conceptual motivation for the proposed TrafficSENSE framework.
 
 ---
@@ -298,4 +300,4 @@ The findings were subsequently used to support technical discussions and the bro
 
 ## 16. References
 
-The detailed reference list for the reviewed studies will be maintained separately in the repository to keep this document focused on the literature analysis and research findings.
+The detailed reference list for the reviewed studies is maintained separately in references.md.
